@@ -1,3 +1,6 @@
+# About
+The Messaging.Primitives library provides primitive types (interfaces) to promote message/event-oriented design in .NET.  The main goal is to facilitate a composable message-oriented application by separating the responsibilities of routing message from handling/processing messages.
+
 # Recipes
 ## Reference Message
 	public class GetLastTradePriceCommand : IMessage
